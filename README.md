@@ -16,4 +16,4 @@ That is the fingerprint of a document we'll publish here later. When we do, anyo
 shasum -a 256 the-document.md
 ```
 
-All rights reserved for now. An open licence will come with the document.
+All rights reserved for now: see [LICENSE](LICENSE). An open licence will come with the document.
